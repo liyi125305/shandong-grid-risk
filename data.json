@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-16T01:54:40.763405+00:00",
+  "generated_at": "2026-12-16T16:42:08.916014+00:00",
   "base_price": 350.0,
   "dates": [
-    "12-16",
     "12-17",
     "12-18",
     "12-19",
@@ -16,7 +15,8 @@
     "12-27",
     "12-28",
     "12-29",
-    "12-30"
+    "12-30",
+    "12-31"
   ],
   "nodes": {
     "jinan": {
@@ -27,64 +27,64 @@
       "population": 9202400,
       "population_weight": 1.1598445541434723,
       "weather": {
-        "12-16": {
-          "tmax": -0.2,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 6.0,
+          "tmax": 6.4,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 1.1,
+          "tmax": 1.3,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 1.7,
+          "tmax": 2.1,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 3.1,
+          "tmax": 3.4,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 6.6,
+          "tmax": 5.0,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 6.9,
+          "tmax": 6.8,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.8,
+          "tmax": 6.4,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 6.0,
+          "tmax": 7.3,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 2.9,
+          "tmax": 0.9,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 3.2,
+          "tmax": 5.7,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -2.4,
+          "tmax": 0.4,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -3.3,
+          "tmax": 1.8,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 2.8,
+          "tmax": 0.1,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 5.1,
+          "tmax": -2.4,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 8.2,
           "precip": 0.0
         }
       }
@@ -97,64 +97,64 @@
       "population": 10071700,
       "population_weight": 1.26940867555929,
       "weather": {
-        "12-16": {
-          "tmax": 1.5,
-          "precip": 0.0
-        },
         "12-17": {
           "tmax": 5.2,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 3.1,
+          "tmax": 2.8,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 2.9,
+          "tmax": 2.3,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 2.5,
+          "tmax": 1.6,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 4.6,
+          "tmax": 4.3,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 5.6,
+          "tmax": 5.5,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 7.4,
+          "tmax": 6.7,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 9.0,
+          "tmax": 6.5,
           "precip": 2.4
         },
         "12-25": {
-          "tmax": 5.2,
+          "tmax": 4.7,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 3.2,
+          "tmax": 3.6,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": 0.2,
+          "tmax": 3.2,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -4.5,
+          "tmax": 0.0,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.0,
+          "tmax": 1.3,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 5.7,
+          "tmax": -3.6,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 6.2,
           "precip": 0.0
         }
       }
@@ -167,65 +167,65 @@
       "population": 7102600,
       "population_weight": 0.8951916815460561,
       "weather": {
-        "12-16": {
-          "tmax": 2.0,
-          "precip": 0.1
-        },
         "12-17": {
-          "tmax": 5.0,
+          "tmax": 5.3,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 1.4,
+          "tmax": 1.2,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 2.3,
+          "tmax": 2.7,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 2.4,
+          "tmax": 1.3,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 5.6,
+          "tmax": 4.6,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 7.0,
+          "tmax": 6.7,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 7.8,
+          "tmax": 6.7,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 4.3,
-          "precip": 5.4
+          "tmax": 5.4,
+          "precip": 1.2
         },
         "12-25": {
-          "tmax": 3.5,
-          "precip": 0.0
+          "tmax": 1.7,
+          "precip": 0.6
         },
         "12-26": {
-          "tmax": 2.3,
+          "tmax": 4.3,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -1.4,
-          "precip": 2.4
+          "tmax": 0.9,
+          "precip": 0.9
         },
         "12-28": {
-          "tmax": -5.4,
-          "precip": 2.4
+          "tmax": -1.5,
+          "precip": 0.3
         },
         "12-29": {
-          "tmax": 0.6,
-          "precip": 0.0
+          "tmax": -2.4,
+          "precip": 0.6
         },
         "12-30": {
-          "tmax": 3.6,
-          "precip": 0.0
+          "tmax": -5.0,
+          "precip": 2.1
+        },
+        "12-31": {
+          "tmax": 4.3,
+          "precip": 0.8
         }
       }
     },
@@ -237,64 +237,64 @@
       "population": 9386700,
       "population_weight": 1.1830732065959457,
       "weather": {
-        "12-16": {
-          "tmax": 0.6,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 4.9,
+          "tmax": 5.2,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 2.9,
-          "precip": 0.0
-        },
-        "12-19": {
-          "tmax": 2.6,
-          "precip": 0.0
-        },
-        "12-20": {
           "tmax": 2.5,
           "precip": 0.0
         },
+        "12-19": {
+          "tmax": 2.1,
+          "precip": 0.0
+        },
+        "12-20": {
+          "tmax": 1.5,
+          "precip": 0.0
+        },
         "12-21": {
-          "tmax": 5.4,
+          "tmax": 4.0,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 6.8,
+          "tmax": 6.5,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 6.2,
+          "tmax": 5.9,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 4.3,
-          "precip": 1.2
+          "tmax": 7.4,
+          "precip": 1.8
         },
         "12-25": {
           "tmax": 1.9,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 4.2,
+          "tmax": 5.7,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -2.3,
+          "tmax": 0.4,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -5.0,
+          "tmax": 0.7,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.8,
+          "tmax": -0.4,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 6.0,
+          "tmax": -4.0,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 6.2,
           "precip": 0.0
         }
       }
@@ -307,64 +307,64 @@
       "population": 4704100,
       "population_weight": 0.592891502993383,
       "weather": {
-        "12-16": {
-          "tmax": 0.5,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 6.2,
+          "tmax": 7.0,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 1.8,
+          "tmax": 1.7,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 2.1,
+          "tmax": 1.8,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 3.1,
+          "tmax": 2.6,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 7.4,
+          "tmax": 4.6,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 7.5,
+          "tmax": 7.3,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 6.4,
+          "tmax": 6.5,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 5.7,
-          "precip": 0.0
+          "tmax": 7.6,
+          "precip": 0.6
         },
         "12-25": {
-          "tmax": 2.0,
+          "tmax": 1.0,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 4.4,
+          "tmax": 6.1,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -3.2,
+          "tmax": -0.1,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -4.1,
+          "tmax": 1.8,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.9,
+          "tmax": -0.3,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 6.2,
+          "tmax": -4.1,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 6.9,
           "precip": 0.0
         }
       }
@@ -377,64 +377,64 @@
       "population": 11018400,
       "population_weight": 1.3887280747820607,
       "weather": {
-        "12-16": {
-          "tmax": 1.1,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 4.5,
+          "tmax": 4.3,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 1.8,
-          "precip": 1.1
+          "tmax": 1.7,
+          "precip": 1.2
         },
         "12-19": {
-          "tmax": 1.3,
-          "precip": 0.0
+          "tmax": 1.1,
+          "precip": 0.1
         },
         "12-20": {
-          "tmax": 2.5,
+          "tmax": 1.7,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 4.4,
+          "tmax": 4.0,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 4.8,
+          "tmax": 4.5,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 6.1,
-          "precip": 0.0
+          "tmax": 7.9,
+          "precip": 0.3
         },
         "12-24": {
-          "tmax": 8.9,
-          "precip": 0.0
+          "tmax": 9.2,
+          "precip": 1.5
         },
         "12-25": {
-          "tmax": 4.8,
+          "tmax": 3.8,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 3.5,
+          "tmax": 4.0,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -0.1,
+          "tmax": 2.9,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -3.0,
+          "tmax": 0.8,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 2.3,
+          "tmax": 3.1,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 6.1,
+          "tmax": -1.5,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 7.6,
           "precip": 0.0
         }
       }
@@ -447,64 +447,64 @@
       "population": 8357900,
       "population_weight": 1.0534061548156706,
       "weather": {
-        "12-16": {
-          "tmax": 1.4,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 5.8,
+          "tmax": 6.2,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 2.3,
-          "precip": 0.5
+          "tmax": 2.2,
+          "precip": 0.4
         },
         "12-19": {
-          "tmax": 2.1,
+          "tmax": 2.2,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 4.1,
+          "tmax": 3.1,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 5.7,
+          "tmax": 5.0,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 6.4,
+          "tmax": 6.0,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.1,
+          "tmax": 6.3,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 7.6,
+          "tmax": 8.5,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 3.3,
+          "tmax": 2.7,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 5.1,
+          "tmax": 5.6,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": 0.8,
+          "tmax": 2.6,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -1.5,
+          "tmax": 2.6,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.8,
+          "tmax": 4.0,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 7.8,
+          "tmax": -0.6,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 9.2,
           "precip": 0.0
         }
       }
@@ -517,28 +517,24 @@
       "population": 5611200,
       "population_weight": 0.7072198298498057,
       "weather": {
-        "12-16": {
-          "tmax": 0.2,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 5.8,
+          "tmax": 6.0,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 2.2,
+          "tmax": 2.0,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 2.8,
+          "tmax": 2.9,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 4.1,
+          "tmax": 3.7,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 6.1,
+          "tmax": 4.6,
           "precip": 0.0
         },
         "12-22": {
@@ -546,35 +542,39 @@
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.6,
+          "tmax": 6.1,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 6.3,
+          "tmax": 7.6,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 2.0,
+          "tmax": 1.1,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 2.8,
+          "tmax": 3.9,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -2.7,
+          "tmax": -1.4,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -2.0,
+          "tmax": 1.9,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 2.4,
+          "tmax": -1.4,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 4.6,
+          "tmax": -2.6,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 8.1,
           "precip": 0.0
         }
       }
@@ -587,16 +587,12 @@
       "population": 5952500,
       "population_weight": 0.7502363197143157,
       "weather": {
-        "12-16": {
-          "tmax": 0.3,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 6.1,
+          "tmax": 6.4,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 1.5,
+          "tmax": 1.3,
           "precip": 0.0
         },
         "12-19": {
@@ -604,47 +600,51 @@
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 3.9,
+          "tmax": 3.6,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 5.7,
+          "tmax": 5.1,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 5.9,
+          "tmax": 5.6,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.4,
+          "tmax": 6.4,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 6.7,
+          "tmax": 8.8,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 2.3,
+          "tmax": 1.9,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 4.6,
+          "tmax": 5.1,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -1.9,
+          "tmax": -0.0,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -1.4,
+          "tmax": 2.9,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.3,
+          "tmax": 1.2,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 6.4,
+          "tmax": -1.5,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 9.1,
           "precip": 0.0
         }
       }
@@ -657,12 +657,8 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": 0.3,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 6.1,
+          "tmax": 6.3,
           "precip": 0.0
         },
         "12-18": {
@@ -674,47 +670,51 @@
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 3.5,
+          "tmax": 3.6,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 7.1,
+          "tmax": 4.9,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 7.4,
+          "tmax": 7.1,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.5,
+          "tmax": 6.4,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 6.2,
+          "tmax": 7.5,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 2.4,
+          "tmax": 1.1,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 3.5,
+          "tmax": 5.8,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -2.6,
+          "tmax": 0.3,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -2.9,
+          "tmax": 1.9,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.3,
+          "tmax": 0.2,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 5.5,
+          "tmax": -2.5,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 8.3,
           "precip": 0.0
         }
       }
@@ -727,44 +727,40 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": 1.3,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 5.8,
-          "precip": 0.0
-        },
-        "12-18": {
-          "tmax": 1.7,
-          "precip": 0.3
-        },
-        "12-19": {
-          "tmax": 2.1,
-          "precip": 0.0
-        },
-        "12-20": {
-          "tmax": 4.6,
-          "precip": 0.0
-        },
-        "12-21": {
-          "tmax": 6.5,
-          "precip": 0.0
-        },
-        "12-22": {
           "tmax": 6.7,
           "precip": 0.0
         },
+        "12-18": {
+          "tmax": 1.5,
+          "precip": 0.6
+        },
+        "12-19": {
+          "tmax": 2.4,
+          "precip": 0.0
+        },
+        "12-20": {
+          "tmax": 3.9,
+          "precip": 0.0
+        },
+        "12-21": {
+          "tmax": 5.7,
+          "precip": 0.0
+        },
+        "12-22": {
+          "tmax": 6.3,
+          "precip": 0.0
+        },
         "12-23": {
-          "tmax": 5.0,
+          "tmax": 5.2,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 7.3,
+          "tmax": 9.0,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 4.4,
+          "tmax": 3.5,
           "precip": 0.0
         },
         "12-26": {
@@ -772,19 +768,23 @@
           "precip": 0.0
         },
         "12-27": {
-          "tmax": 1.0,
+          "tmax": 2.2,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -1.4,
+          "tmax": 3.3,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 4.1,
+          "tmax": 4.0,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 8.6,
+          "tmax": 0.8,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 9.9,
           "precip": 0.0
         }
       }
@@ -797,64 +797,64 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": 0.8,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 5.3,
+          "tmax": 5.5,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 3.1,
+          "tmax": 2.7,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 2.7,
+          "tmax": 2.1,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 2.7,
-          "precip": 0.0
+          "tmax": 1.6,
+          "precip": 0.1
         },
         "12-21": {
-          "tmax": 5.7,
+          "tmax": 4.3,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 7.3,
+          "tmax": 6.8,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 6.2,
-          "precip": 0.0
+          "tmax": 6.0,
+          "precip": 0.3
         },
         "12-24": {
-          "tmax": 4.5,
-          "precip": 1.2
+          "tmax": 7.6,
+          "precip": 2.7
         },
         "12-25": {
           "tmax": 1.8,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 4.4,
+          "tmax": 6.2,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -2.6,
+          "tmax": 0.4,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -4.8,
+          "tmax": 1.0,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.9,
+          "tmax": -0.3,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 6.5,
+          "tmax": -3.9,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 6.1,
           "precip": 0.0
         }
       }
@@ -867,56 +867,52 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": 1.0,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 6.0,
+          "tmax": 5.9,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 1.7,
-          "precip": 1.1
+          "tmax": 1.2,
+          "precip": 1.0
         },
         "12-19": {
-          "tmax": 0.8,
+          "tmax": 0.6,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 2.2,
+          "tmax": 1.3,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 5.0,
+          "tmax": 4.5,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 4.8,
+          "tmax": 4.4,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.3,
-          "precip": 0.0
+          "tmax": 6.5,
+          "precip": 0.6
         },
         "12-24": {
-          "tmax": 8.4,
-          "precip": 0.0
+          "tmax": 8.1,
+          "precip": 2.4
         },
         "12-25": {
-          "tmax": 2.5,
+          "tmax": 2.3,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 4.0,
+          "tmax": 3.5,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -1.8,
+          "tmax": 1.1,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -3.8,
+          "tmax": 0.5,
           "precip": 0.0
         },
         "12-29": {
@@ -924,7 +920,11 @@
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 5.3,
+          "tmax": -3.2,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 5.9,
           "precip": 0.0
         }
       }
@@ -937,16 +937,12 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": -0.1,
-          "precip": 0.2
-        },
         "12-17": {
-          "tmax": 3.1,
+          "tmax": 3.2,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 2.0,
+          "tmax": 1.6,
           "precip": 0.0
         },
         "12-19": {
@@ -954,47 +950,51 @@
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 1.5,
+          "tmax": 1.0,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 4.2,
+          "tmax": 3.7,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 5.8,
+          "tmax": 5.6,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 6.6,
+          "tmax": 5.5,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 2.9,
-          "precip": 10.2
+          "tmax": 4.4,
+          "precip": 2.4
         },
         "12-25": {
           "tmax": 1.0,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 2.6,
+          "tmax": 3.8,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -3.4,
-          "precip": 0.6
-        },
-        "12-28": {
-          "tmax": -5.3,
-          "precip": 0.6
-        },
-        "12-29": {
-          "tmax": 0.1,
+          "tmax": -2.0,
           "precip": 0.0
         },
+        "12-28": {
+          "tmax": -2.0,
+          "precip": 0.0
+        },
+        "12-29": {
+          "tmax": -1.8,
+          "precip": 1.2
+        },
         "12-30": {
-          "tmax": 3.3,
+          "tmax": -6.1,
+          "precip": 1.2
+        },
+        "12-31": {
+          "tmax": 4.1,
           "precip": 0.0
         }
       }
@@ -1007,28 +1007,24 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": 0.2,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 5.8,
+          "tmax": 6.0,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 2.2,
+          "tmax": 2.0,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 2.8,
+          "tmax": 2.9,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 4.1,
+          "tmax": 3.7,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 6.1,
+          "tmax": 4.6,
           "precip": 0.0
         },
         "12-22": {
@@ -1036,35 +1032,39 @@
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.6,
+          "tmax": 6.1,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 6.3,
+          "tmax": 7.6,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 2.0,
+          "tmax": 1.1,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 2.8,
+          "tmax": 3.9,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -2.7,
+          "tmax": -1.4,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -2.0,
+          "tmax": 1.9,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 2.4,
+          "tmax": -1.4,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 4.6,
+          "tmax": -2.6,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 8.1,
           "precip": 0.0
         }
       }
@@ -1077,64 +1077,64 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": 0.3,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 6.2,
+          "tmax": 6.5,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 2.0,
+          "tmax": 1.9,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 2.9,
+          "tmax": 2.8,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 4.1,
+          "tmax": 3.9,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 6.3,
+          "tmax": 5.2,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 5.8,
+          "tmax": 5.9,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 5.8,
+          "tmax": 6.5,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 6.7,
+          "tmax": 9.0,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 2.1,
+          "tmax": 2.0,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 4.1,
+          "tmax": 4.7,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -2.4,
+          "tmax": -0.2,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -1.6,
+          "tmax": 2.9,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 3.7,
+          "tmax": 0.4,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 7.2,
+          "tmax": -1.6,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 9.0,
           "precip": 0.0
         }
       }
@@ -1147,78 +1147,70 @@
       "population": null,
       "population_weight": null,
       "weather": {
-        "12-16": {
-          "tmax": 1.0,
-          "precip": 0.0
-        },
         "12-17": {
-          "tmax": 4.1,
+          "tmax": 4.4,
           "precip": 0.0
         },
         "12-18": {
-          "tmax": 0.9,
+          "tmax": 0.7,
           "precip": 0.0
         },
         "12-19": {
-          "tmax": 1.9,
+          "tmax": 1.7,
           "precip": 0.0
         },
         "12-20": {
-          "tmax": 3.8,
+          "tmax": 2.9,
           "precip": 0.0
         },
         "12-21": {
-          "tmax": 6.1,
+          "tmax": 3.5,
           "precip": 0.0
         },
         "12-22": {
-          "tmax": 6.5,
+          "tmax": 6.2,
           "precip": 0.0
         },
         "12-23": {
-          "tmax": 6.0,
+          "tmax": 6.3,
           "precip": 0.0
         },
         "12-24": {
-          "tmax": 6.4,
+          "tmax": 6.7,
           "precip": 0.0
         },
         "12-25": {
-          "tmax": 1.5,
+          "tmax": -0.3,
           "precip": 0.0
         },
         "12-26": {
-          "tmax": 2.1,
+          "tmax": 4.3,
           "precip": 0.0
         },
         "12-27": {
-          "tmax": -1.9,
+          "tmax": 0.3,
           "precip": 0.0
         },
         "12-28": {
-          "tmax": -4.0,
+          "tmax": 0.8,
           "precip": 0.0
         },
         "12-29": {
-          "tmax": 2.5,
+          "tmax": -2.7,
           "precip": 0.0
         },
         "12-30": {
-          "tmax": 2.8,
+          "tmax": -4.4,
+          "precip": 0.0
+        },
+        "12-31": {
+          "tmax": 7.3,
           "precip": 0.0
         }
       }
     }
   },
   "price_series": [
-    {
-      "date": "12-16",
-      "score": 350.0,
-      "risk": "none",
-      "demand_count": 0,
-      "supply_count": 0,
-      "affected_pop": 0.0
-    },
     {
       "date": "12-17",
       "score": 350.0,
@@ -1277,10 +1269,10 @@
     },
     {
       "date": "12-24",
-      "score": 355.0,
-      "risk": "low",
+      "score": 350.0,
+      "risk": "none",
       "demand_count": 0,
-      "supply_count": 1,
+      "supply_count": 0,
       "affected_pop": 0.0
     },
     {
@@ -1330,20 +1322,17 @@
       "demand_count": 0,
       "supply_count": 0,
       "affected_pop": 0.0
+    },
+    {
+      "date": "12-31",
+      "score": 350.0,
+      "risk": "none",
+      "demand_count": 0,
+      "supply_count": 0,
+      "affected_pop": 0.0
     }
   ],
   "cross_sections": [
-    {
-      "date": "12-16",
-      "id": "central_load",
-      "name": "鲁中受端断面",
-      "type": "demand",
-      "capacity_mw": 30000,
-      "load_mw": 18000.0,
-      "utilization": 0.6,
-      "risk": "low",
-      "message": "鲁中受端断面 12-16 负载 18000/30000 MW （利用率 60.0%）"
-    },
     {
       "date": "12-17",
       "id": "central_load",
@@ -1499,15 +1488,15 @@
       "message": "鲁中受端断面 12-30 负载 18000/30000 MW （利用率 60.0%）"
     },
     {
-      "date": "12-16",
-      "id": "jiaodong_load",
-      "name": "胶东受端断面",
+      "date": "12-31",
+      "id": "central_load",
+      "name": "鲁中受端断面",
       "type": "demand",
-      "capacity_mw": 25000,
-      "load_mw": 15000.0,
+      "capacity_mw": 30000,
+      "load_mw": 18000.0,
       "utilization": 0.6,
       "risk": "low",
-      "message": "胶东受端断面 12-16 负载 15000/25000 MW （利用率 60.0%）"
+      "message": "鲁中受端断面 12-31 负载 18000/30000 MW （利用率 60.0%）"
     },
     {
       "date": "12-17",
@@ -1664,15 +1653,15 @@
       "message": "胶东受端断面 12-30 负载 15000/25000 MW （利用率 60.0%）"
     },
     {
-      "date": "12-16",
-      "id": "lunan_load",
-      "name": "鲁南受端断面",
+      "date": "12-31",
+      "id": "jiaodong_load",
+      "name": "胶东受端断面",
       "type": "demand",
-      "capacity_mw": 20000,
-      "load_mw": 12000.0,
+      "capacity_mw": 25000,
+      "load_mw": 15000.0,
       "utilization": 0.6,
       "risk": "low",
-      "message": "鲁南受端断面 12-16 负载 12000/20000 MW （利用率 60.0%）"
+      "message": "胶东受端断面 12-31 负载 15000/25000 MW （利用率 60.0%）"
     },
     {
       "date": "12-17",
@@ -1829,15 +1818,15 @@
       "message": "鲁南受端断面 12-30 负载 12000/20000 MW （利用率 60.0%）"
     },
     {
-      "date": "12-16",
-      "id": "external_inflow",
-      "name": "外电入鲁断面",
-      "type": "supply",
-      "capacity_mw": 35000,
-      "load_mw": 17500.0,
-      "utilization": 0.5,
+      "date": "12-31",
+      "id": "lunan_load",
+      "name": "鲁南受端断面",
+      "type": "demand",
+      "capacity_mw": 20000,
+      "load_mw": 12000.0,
+      "utilization": 0.6,
       "risk": "low",
-      "message": "外电入鲁断面 12-16 负载 17500/35000 MW （利用率 50.0%）"
+      "message": "鲁南受端断面 12-31 负载 12000/20000 MW （利用率 60.0%）"
     },
     {
       "date": "12-17",
@@ -1922,10 +1911,10 @@
       "name": "外电入鲁断面",
       "type": "supply",
       "capacity_mw": 35000,
-      "load_mw": 18750.0,
-      "utilization": 0.536,
+      "load_mw": 17500.0,
+      "utilization": 0.5,
       "risk": "low",
-      "message": "外电入鲁断面 12-24 负载 18750/35000 MW （利用率 53.6%）"
+      "message": "外电入鲁断面 12-24 负载 17500/35000 MW （利用率 50.0%）"
     },
     {
       "date": "12-25",
@@ -1994,15 +1983,15 @@
       "message": "外电入鲁断面 12-30 负载 17500/35000 MW （利用率 50.0%）"
     },
     {
-      "date": "12-16",
-      "id": "west_renewable",
-      "name": "西部风光送出断面",
-      "type": "renewable",
-      "capacity_mw": 15000,
-      "load_mw": 6000.0,
-      "utilization": 0.4,
+      "date": "12-31",
+      "id": "external_inflow",
+      "name": "外电入鲁断面",
+      "type": "supply",
+      "capacity_mw": 35000,
+      "load_mw": 17500.0,
+      "utilization": 0.5,
       "risk": "low",
-      "message": "西部风光送出断面 12-16 负载 6000/15000 MW （利用率 40.0%）"
+      "message": "外电入鲁断面 12-31 负载 17500/35000 MW （利用率 50.0%）"
     },
     {
       "date": "12-17",
@@ -2159,15 +2148,15 @@
       "message": "西部风光送出断面 12-30 负载 6000/15000 MW （利用率 40.0%）"
     },
     {
-      "date": "12-16",
-      "id": "north_renewable",
-      "name": "北部风光送出断面",
+      "date": "12-31",
+      "id": "west_renewable",
+      "name": "西部风光送出断面",
       "type": "renewable",
-      "capacity_mw": 12000,
-      "load_mw": 4800.0,
+      "capacity_mw": 15000,
+      "load_mw": 6000.0,
       "utilization": 0.4,
       "risk": "low",
-      "message": "北部风光送出断面 12-16 负载 4800/12000 MW （利用率 40.0%）"
+      "message": "西部风光送出断面 12-31 负载 6000/15000 MW （利用率 40.0%）"
     },
     {
       "date": "12-17",
@@ -2322,6 +2311,17 @@
       "utilization": 0.4,
       "risk": "low",
       "message": "北部风光送出断面 12-30 负载 4800/12000 MW （利用率 40.0%）"
+    },
+    {
+      "date": "12-31",
+      "id": "north_renewable",
+      "name": "北部风光送出断面",
+      "type": "renewable",
+      "capacity_mw": 12000,
+      "load_mw": 4800.0,
+      "utilization": 0.4,
+      "risk": "low",
+      "message": "北部风光送出断面 12-31 负载 4800/12000 MW （利用率 40.0%）"
     }
   ]
 }
